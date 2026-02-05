@@ -1,0 +1,235 @@
+*, html {
+margin: 0%;
+padding: 0%;
+
+}
+.aa {
+   
+    
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap');
+
+body, h1, h2, h3, h4, h5, h6, p, a {
+  font-family: "Roboto", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+   
+    background-image: url('24472.png');
+    align-items: center;
+    background-size: cover;
+    height: 100vh;
+ 
+}
+.a2 { 
+    text-align: center;
+    margin-top: 50px;
+    color: rgb(255, 255, 255);
+    height: 60vh;
+    
+
+}
+div {
+    text-align: center;
+}
+.a1 { 
+    text-align: center;
+    background-color: rgb(232, 0, 240);
+    align-items: center;
+    height: 5vh;
+
+}
+
+.a1 ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 2px;
+    overflow: hidden;
+    background-color: rgb(216, 0, 0);
+}
+
+.a3 h1 {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    height: 10vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.b1  {
+    display: inline;
+    margin: 20px;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    
+    padding: 1px;
+    list-style-type: none;
+    width: 0%;
+    height: 0px;
+
+}
+
+.img1 {
+    margin-top: 20px;
+    border: 5px solid black;
+    border-radius: 40px;
+    height: 100%;
+    width: 100%;
+}
+.a11 {
+    text-decoration: none;
+    color: white;
+}
+
+.b1:hover {
+
+    border-radius: 10px;
+    color: #fff;
+}
+
+.a5 {
+    margin-top: 20px;
+    align-items: center;
+}
+.c1 {
+  display: inline;
+    margin: 20px;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    padding: 5px;
+    list-style-type: none;
+    width: 10%;
+    height: 10px;
+
+
+}
+.c1:hover {
+     
+    border-radius: 10px;
+    color: #fff;
+ 
+}
+.img1.polaroid {
+  width: 284px;
+  padding: 10px 10px 20px 10px;
+  border: 100px solid #BFBFBF;
+  background-color: white;
+  box-shadow: 10px 10px 5px #aaaaaa;}
+
+
+  *{
+    margin: 0;
+    padding:0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000;
+}
+a{
+    position: relative;
+    display: inline-block;
+    padding: 25px 30px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #03e9f4;
+    font-size: 1.2rem;
+    transition: .5s;
+    overflow: hidden;
+    margin-right: 70px;
+}
+a:hover{
+    background-color: #03e9f4;
+    color: #050801;
+    box-shadow: 0 0 5px #03e9f4,
+                0 0 25px#03e9f4,
+                0 0 50px #03e9f4,
+                0 0 300px #03e9f4;
+    -webkit-box-reflect: below 1px linear-gradient(transparent,#0005);
+}
+a:first-child{
+    filter: hue-rotate(225deg);
+}
+a:last-child{
+    filter: hue-rotate(90deg);
+}
+span{
+    position: absolute;
+    display: block;
+}
+span:nth-child(1){
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg,transparent,#03e9f4);
+    animation: animate1 1s infinite;
+}
+@keyframes animate1{
+    0%{
+        left:-100%;
+    }
+    100%{
+        left: 100%;
+    }
+}
+a span:nth-child(2){
+    top: -100%;
+    right: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(180deg,transparent,#03e9f4);
+    animation: animate2 1s infinite;
+    animation-delay: .25s;
+}
+@keyframes animate2{
+    0%{
+        top:-100%;
+    }
+    100%{
+        top: 100%;
+    }
+}
+a span:nth-child(3){
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(270deg,transparent,#03e9f4);
+    animation: animate3 1s infinite;
+    animation-delay: .5s;
+}
+@keyframes animate3{
+    0%{
+        right: -100%;
+    }
+    100%{
+        right: 100%;
+    }
+}
+a span:nth-child(4){
+    bottom: -100%;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(360deg,transparent,#dbe0e0);
+    animation: animate4 1s infinite;
+    animation-delay: .75s;
+}
+@keyframes animate4{
+    0%{
+        bottom: -100%;
+    }
+    100%{
+        bottom: 100%;
+    }
+}
